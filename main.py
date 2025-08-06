@@ -1,1 +1,1 @@
-print("Hitler was right")
+print("Hitler was definetly right")
