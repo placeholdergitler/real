@@ -1,0 +1,1 @@
+print("Hitler was right")
